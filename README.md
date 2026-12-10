@@ -1,5 +1,8 @@
 # 自动整理器 · Auto Organizer
 
+![Katharsis](assets/katharsis-dark.png)
+
+
 一个 Windows 桌面小工具：自动把 **下载文件夹** 和 **桌面** 上散落的文件，按扩展名归进分类目录。
 
 纯 Python 标准库实现，零依赖、不联网、**只移动不删除**、每次移动都可撤销。带图形界面，也可以打包成单个 exe 分发。
@@ -122,6 +125,13 @@ python advisor.py --scan D:\ --offline          # 不联网，只出规则报告
 ### 红线
 
 **AI 只做判断，永远不做执行。** 这份报告是只读的；要动手得用另一个命令，而且只移动到隔离区。
+
+
+## 部署与图标
+
+- **一键部署**：`部署提示词.md` —— 整段贴给 AI，五分钟装完并自检
+- **桌面快捷方式**：指向 `dist/Katharsis.exe`，图标用 `assets/katharsis.ico`
+- **图标源文件**：`make_icon.py`（Pillow 生成，改配色改常量即可重出）
 
 ## 命令行
 

@@ -1,5 +1,16 @@
 # 版本记录
 
+## v0.4.0 — 2026-12-10
+
+**图标 / 打包 / 极简部署**
+
+- 新图标：黑色大写 K，背后一把红色匕首（`assets/katharsis.ico` + `.png`）
+- `make_icon.py`：Pillow 生成，可重出任意尺寸
+- `build.py` 改用 `Katharsis.exe` 并嵌入图标
+- 新增 `部署提示词.md`：整段贴给 AI 即可装完并自检
+- 桌面快捷方式指向 `dist/Katharsis.exe`
+
+
 ## v0.3.0 — 2026-12-10
 
 **新增 `advisor.py`：AI 体检（只读）**

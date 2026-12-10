@@ -3,7 +3,7 @@
 """用 PyInstaller 把 gui.py 打包成单文件 exe。
 
 用法：python build.py
-产物：dist/AutoOrganizer.exe（约 10–15 MB）+ dist/config.json
+产物：dist/Katharsis.exe（约 10–15 MB）+ dist/config.json
 """
 
 import os
@@ -14,7 +14,8 @@ import time
 BASE = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(BASE, "dist")
 BUILD = os.path.join(BASE, "build")
-NAME = "AutoOrganizer"
+NAME = "Katharsis"
+ICON = os.path.join(BASE, "assets", "katharsis.ico")
 
 
 def main():
@@ -35,7 +36,7 @@ def main():
         "--distpath", DIST,
         "--workpath", BUILD,
         "--specpath", BUILD,
-    ])
+    ] + (["--icon", ICON] if os.path.exists(ICON) else []))
 
     exe = os.path.join(DIST, NAME + ".exe")
     if not os.path.exists(exe):
